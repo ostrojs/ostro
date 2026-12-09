@@ -55,6 +55,7 @@ describe('End-to-End Application Integration with Existing src Directory', () =>
     });
 
     test('Simulated request-response lifecycle with all registered middleware', () => {
+        appInstance.setBasePath(srcDir);
         const httpKernel = appInstance.make('@ostro/contracts/http/kernel');
         expect(httpKernel).toBeDefined();
         expect(httpKernel.getBootstrappers()).toHaveLength(6);

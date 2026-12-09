@@ -84,6 +84,7 @@ describe('Real-World Full Application Lifecycle & Feature Verification (TypeScri
             process.env.DB_DATABASE = ':memory:';
 
             app = require('../../bootstrap/app').default;
+            app.setBasePath(appDir);
             kernel = app.make('@ostro/contracts/http/kernel');
 
             // Override sqlite database config to in-memory for testing isolation
