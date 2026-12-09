@@ -20,3 +20,5 @@ package-lock.json
 /.nova
 /.vscode
 /.zed
+
+coverage/
