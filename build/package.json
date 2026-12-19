@@ -9,7 +9,7 @@
     "MVC framework",
     "nodejs framework"
   ],
-  "author": "amar",
+  "author": "OstroJS Team",
   "license": "MIT",
   "scripts": {
     "lint:check": "eslint .",
