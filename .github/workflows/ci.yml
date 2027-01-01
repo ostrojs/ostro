@@ -1,0 +1,11 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [dev, master]
+  push:
+    branches: [dev, master]
+
+jobs:
+  ci:
+    uses: ostrojs/.github/.github/workflows/reusable-ci.yml@main

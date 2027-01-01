@@ -1,0 +1,15 @@
+name: First-Time Contributor Welcome
+
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    uses: ostrojs/.github/.github/workflows/reusable-welcome.yml@main
