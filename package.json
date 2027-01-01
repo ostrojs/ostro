@@ -59,5 +59,8 @@
   },
   "homepage": "https://github.com/ostrojs/ostro#readme",
   "main": "src/app.ts",
-  "types": "src/app.ts"
+  "types": "src/app.ts",
+  "overrides": {
+    "bcrypt": "^6.0.0"
+  }
 }
