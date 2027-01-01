@@ -24,7 +24,7 @@ jobs:
             fi
           elif [ "$BASE_REF" = "master" ]; then
             if [ "$HEAD_REPO" != "$BASE_REPO" ] || [ "$HEAD_REF" != "dev" ]; then
-              echo "::error::PRs targeting 'master' must come from upstream 'dev' branch."
+              echo "::error::PRs targeting 'master' must come from upstream 'dev' branch. Please change this PR's base branch to 'dev'."
               exit 1
             fi
           fi
