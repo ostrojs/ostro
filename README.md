@@ -22,6 +22,14 @@
     <a href="https://ostrojs.com">
       Website
     </a>
+    &middot;
+    <a href="https://ostrojs.com/docs/2.x/installation">
+      Docs
+    </a>
+    &middot;
+    <a href="https://github.com/ostrojs/docs">
+      Improve Docs
+    </a>
    
   </h3>
 </div>
@@ -30,7 +38,7 @@
 [javascript-image]: https://img.shields.io/badge/JS-javascript-green
 [javascript-url]:  "javascript"
 
-[nodejs-image]: https://img.shields.io/badge/node-%3E%3D%2012.0.0-green
+[nodejs-image]: https://img.shields.io/badge/node-%3E%3D%2022.0.0-green
 [npm-url]: https://npmjs.org/package/@ostro/ostro "npm"
 
 [license-image]: https://img.shields.io/github/license/ostrojs/ostro

@@ -1,0 +1,14 @@
+name: Weekly Security Audit
+
+on:
+  schedule:
+    - cron: '36 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  security-audit:
+    uses: ostrojs/.github/.github/workflows/reusable-security-audit.yml@main
