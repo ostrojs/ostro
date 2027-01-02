@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.1] - 2027-01-02
+
+### Security
+- Updated `@ostro/framework` to `^2.1.1` (pulling `lodash.set` and `bcrypt@^6.0.0` security fixes, #44).
+
 ## [2.0.0] - 2026-12-17
 
 ### Added
